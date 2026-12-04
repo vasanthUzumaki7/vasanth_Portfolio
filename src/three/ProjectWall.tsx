@@ -8,11 +8,10 @@ import { ROOM } from "./Room";
 
 const W = 1.2;
 const H = 0.69;
-// Top row of 3, bottom row of 2 — positions along the right wall (z, y)
-const SLOTS: [number, number][] = [
-  [-2.35, 2.75], [-0.95, 2.75], [0.45, 2.75],
-  [-1.65, 1.75], [-0.25, 1.75],
-];
+// Four frames per row, positioned along the right wall (z, y).
+const COLUMNS = [-2.35, -0.85, 0.65, 2.15];
+const FIRST_ROW_Y = 2.75;
+const ROW_GAP = 1;
 
 function Frame({ index, z, y }: { index: number; z: number; y: number }) {
   const project = projects[index];
@@ -60,7 +59,12 @@ export default function ProjectWall() {
   return (
     <group>
       {projects.map((_, i) => (
-        <Frame key={i} index={i} z={SLOTS[i][0]} y={SLOTS[i][1]} />
+        <Frame
+          key={i}
+          index={i}
+          z={COLUMNS[i % COLUMNS.length]}
+          y={FIRST_ROW_Y - Math.floor(i / COLUMNS.length) * ROW_GAP}
+        />
       ))}
     </group>
   );

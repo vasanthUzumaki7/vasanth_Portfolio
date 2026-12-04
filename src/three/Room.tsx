@@ -61,7 +61,7 @@ function Shell({ shadow }: { shadow: boolean }) {
         { a: [0.08, win.y1 - win.y0, 0.05] as V3, p: [leftX + 0.02, (win.y0 + win.y1) / 2, (win.z0 + win.z1) / 2] as V3 },
       ].map((f, i) => <Box key={i} args={f.a} position={f.p} color="#0b0b14" roughness={0.4} />)}
       {/* window sill */}
-      <Box args={[0.35, 0.06, win.z1 - win.z0 + 0.3]} position={[leftX + 0.12, win.y0 - 0.03, (win.z0 + win.z1) / 2]} color="#3b2c33" />
+      <Box args={[0.35, 0.06, win.z1 - win.z0 + 0.3]} position={[leftX + 0.12, win.y0 - 0.03, (win.z0 + win.z1) / 2]} color="#344044" />
 
       {/* LED strips */}
       <Box args={[w, 0.035, 0.035]} position={[0, h - 0.12, backZ + 0.03]} color={led} emissive={led} emissiveIntensity={3} />

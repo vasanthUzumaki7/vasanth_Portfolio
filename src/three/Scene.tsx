@@ -97,7 +97,7 @@ function Lights() {
       <hemisphereLight ref={hemi} intensity={0.55} />
       {/* desk lamp */}
       <pointLight ref={lamp} position={[-0.7, 1.4, -2.75]} intensity={5} distance={5} decay={1.6} />
-      {/* pink rim light from the front-right */}
+      {/* cool accent light from the front-right */}
       <pointLight ref={fill} position={[3, 3.6, 2]} intensity={6} distance={9} decay={1.5} />
       {/* soft moonlight through the window */}
       <directionalLight position={[-10, 6, -3]} intensity={0.7} color="#a5b4fc" />

@@ -10,8 +10,7 @@ export default function Navbar() {
   return (
     <header className="navbar">
       <a href="#home" className="logo" aria-label="Back to top">
-        <span className="logo-mark">V</span>
-        <span>VASANTH<b>.DEV</b></span>
+        <img className="logo-image" src="/img/logo.png" alt="" />
       </a>
       <nav className={`nav-links ${open ? "open" : ""}`} aria-label="Main navigation">
         {sections.map((s, i) => (
@@ -28,7 +27,7 @@ export default function Navbar() {
           title={shadow ? "Leave Shadow mode" : "Enter Shadow mode"}
         >
           <Ghost size={17} />
-          <span>{shadow ? "Shadow" : "Arise"}</span>
+          <span>{shadow ? "Shadow" : "Enter Gate"}</span>
         </button>
         <button className="menu-btn" onClick={() => setOpen(!open)} aria-label="Toggle menu" aria-expanded={open}>
           {open ? <X size={20} /> : <Menu size={20} />}

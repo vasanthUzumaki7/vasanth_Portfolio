@@ -219,11 +219,11 @@ export function Contact() {
   );
 }
 
-export function ProjectLinks({ live, github }: { live?: string; github: string }) {
+export function ProjectLinks({ live, github }: { live?: string; github?: string }) {
   return (
     <div className="modal-links">
       {live && <a className="btn btn-primary" href={live} target="_blank" rel="noreferrer"><ExternalLink size={17} /> Live Demo</a>}
-      <a className="btn btn-ghost" href={github} target="_blank" rel="noreferrer"><GithubIcon /> Source Code</a>
+      {github && <a className="btn btn-ghost" href={github} target="_blank" rel="noreferrer"><GithubIcon /> Source Code</a>}
     </div>
   );
 }
